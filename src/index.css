@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Outfit', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-[#F8FAFC] text-warm-200;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: rgba(139, 92, 246, 0.2);
+    color: #1E293B;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-xl border border-slate-200 shadow-sm;
+  }
+  .card-raised {
+    @apply bg-white rounded-xl border border-slate-200 shadow-md;
+  }
+
+  .factor-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+  .factor-pill-momentum,
+  .factor-pill-conversion,
+  .factor-pill-engagement {
+    @apply bg-purple-50 text-purple-700;
+  }
+
+  .btn {
+    @apply inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-200;
+  }
+  .btn-primary {
+    @apply btn bg-purple-600 text-white hover:bg-purple-700 shadow-sm;
+  }
+  .btn-ghost {
+    @apply btn text-slate-500 hover:bg-slate-100 hover:text-slate-700;
+  }
+  .btn-outline {
+    @apply btn border border-slate-300 text-slate-600 hover:border-purple-300 hover:text-purple-700 hover:bg-purple-50;
+  }
+
+  .score-text {
+    @apply font-mono font-medium tracking-tight;
+  }
+
+  .section-title {
+    @apply font-display text-xl font-medium text-slate-800 tracking-tight;
+  }
+
+  .label-caps {
+    @apply text-2xs font-semibold uppercase tracking-widest text-slate-400;
+  }
+
+  .noise-overlay {
+    background: none;
+    pointer-events: none;
+  }
+}
