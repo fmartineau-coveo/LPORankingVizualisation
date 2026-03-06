@@ -1,3 +1,10 @@
+
+<img width="1399" height="498" alt="Screenshot 2026-03-06 at 5 18 59 PM" src="https://github.com/user-attachments/assets/3049e6b6-76ae-43ab-837c-f74cd5b14ff6" />
+<img width="1476" height="839" alt="Screenshot 2026-03-06 at 5 28 56 PM" src="https://github.com/user-attachments/assets/97ee2120-c3c8-4cbf-af4c-94d2c8000b73" />
+<img width="1499" height="724" alt="Screenshot 2026-03-06 at 5 23 05 PM" src="https://github.com/user-attachments/assets/90fba661-d2f8-4afe-b96f-29d09fa69c01" />
+
+
+
 # Merchandising Hub — Listing Page Optimizer
 
 A visual analytics dashboard that explains how the **Listing Page Optimizer (LPO)** ranks products across catalog listing pages. Built for commerce merchandisers who need to understand *why* a product holds its position — not just *what* position it holds.
